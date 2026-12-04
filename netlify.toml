@@ -1,0 +1,16 @@
+# FindBack Pakistan frontend — Netlify (repo-root import)
+# Set VITE_API_URL in Netlify UI (Site settings -> Environment variables)
+# to your Render backend URL, e.g. https://findback-backend.onrender.com
+[build]
+  base = "frontend"
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# SPA fallback: all routes serve index.html (React Router)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

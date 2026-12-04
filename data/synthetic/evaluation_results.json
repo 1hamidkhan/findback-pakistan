@@ -1,0 +1,256 @@
+{
+ "dataset": {
+  "total_pairs": 360,
+  "positive": 120,
+  "negative": 240,
+  "seed": 42,
+  "synthetic": true
+ },
+ "exact_baseline": {
+  "tp": 66,
+  "fp": 0,
+  "fn": 54,
+  "tn": 240,
+  "precision": 1.0,
+  "recall": 0.55,
+  "f1": 0.7097,
+  "false_positive_rate": 0.0,
+  "false_negative_rate": 0.45,
+  "confusion_matrix": [
+   [
+    240,
+    0
+   ],
+   [
+    54,
+    66
+   ]
+  ]
+ },
+ "fuzzy_only": {
+  "tp": 87,
+  "fp": 0,
+  "fn": 33,
+  "tn": 240,
+  "precision": 1.0,
+  "recall": 0.725,
+  "f1": 0.8406,
+  "false_positive_rate": 0.0,
+  "false_negative_rate": 0.275,
+  "confusion_matrix": [
+   [
+    240,
+    0
+   ],
+   [
+    33,
+    87
+   ]
+  ]
+ },
+ "weighted_threshold_sweep": [
+  {
+   "threshold": 30,
+   "tp": 120,
+   "fp": 172,
+   "fn": 0,
+   "tn": 68,
+   "precision": 0.411,
+   "recall": 1.0,
+   "f1": 0.5825,
+   "false_positive_rate": 0.7167,
+   "false_negative_rate": 0.0,
+   "confusion_matrix": [
+    [
+     68,
+     172
+    ],
+    [
+     0,
+     120
+    ]
+   ]
+  },
+  {
+   "threshold": 40,
+   "tp": 120,
+   "fp": 86,
+   "fn": 0,
+   "tn": 154,
+   "precision": 0.5825,
+   "recall": 1.0,
+   "f1": 0.7362,
+   "false_positive_rate": 0.3583,
+   "false_negative_rate": 0.0,
+   "confusion_matrix": [
+    [
+     154,
+     86
+    ],
+    [
+     0,
+     120
+    ]
+   ]
+  },
+  {
+   "threshold": 50,
+   "tp": 120,
+   "fp": 30,
+   "fn": 0,
+   "tn": 210,
+   "precision": 0.8,
+   "recall": 1.0,
+   "f1": 0.8889,
+   "false_positive_rate": 0.125,
+   "false_negative_rate": 0.0,
+   "confusion_matrix": [
+    [
+     210,
+     30
+    ],
+    [
+     0,
+     120
+    ]
+   ]
+  },
+  {
+   "threshold": 60,
+   "tp": 120,
+   "fp": 8,
+   "fn": 0,
+   "tn": 232,
+   "precision": 0.9375,
+   "recall": 1.0,
+   "f1": 0.9677,
+   "false_positive_rate": 0.0333,
+   "false_negative_rate": 0.0,
+   "confusion_matrix": [
+    [
+     232,
+     8
+    ],
+    [
+     0,
+     120
+    ]
+   ]
+  },
+  {
+   "threshold": 70,
+   "tp": 120,
+   "fp": 0,
+   "fn": 0,
+   "tn": 240,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "false_positive_rate": 0.0,
+   "false_negative_rate": 0.0,
+   "confusion_matrix": [
+    [
+     240,
+     0
+    ],
+    [
+     0,
+     120
+    ]
+   ]
+  },
+  {
+   "threshold": 80,
+   "tp": 113,
+   "fp": 0,
+   "fn": 7,
+   "tn": 240,
+   "precision": 1.0,
+   "recall": 0.9417,
+   "f1": 0.97,
+   "false_positive_rate": 0.0,
+   "false_negative_rate": 0.0583,
+   "confusion_matrix": [
+    [
+     240,
+     0
+    ],
+    [
+     7,
+     113
+    ]
+   ]
+  },
+  {
+   "threshold": 90,
+   "tp": 91,
+   "fp": 0,
+   "fn": 29,
+   "tn": 240,
+   "precision": 1.0,
+   "recall": 0.7583,
+   "f1": 0.8626,
+   "false_positive_rate": 0.0,
+   "false_negative_rate": 0.2417,
+   "confusion_matrix": [
+    [
+     240,
+     0
+    ],
+    [
+     29,
+     91
+    ]
+   ]
+  }
+ ],
+ "weighted_best": {
+  "threshold": 70,
+  "tp": 120,
+  "fp": 0,
+  "fn": 0,
+  "tn": 240,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "false_positive_rate": 0.0,
+  "false_negative_rate": 0.0,
+  "confusion_matrix": [
+   [
+    240,
+    0
+   ],
+   [
+    0,
+    120
+   ]
+  ]
+ },
+ "weighted_at_50": {
+  "threshold": 50,
+  "tp": 120,
+  "fp": 30,
+  "fn": 0,
+  "tn": 210,
+  "precision": 0.8,
+  "recall": 1.0,
+  "f1": 0.8889,
+  "false_positive_rate": 0.125,
+  "false_negative_rate": 0.0,
+  "confusion_matrix": [
+   [
+    210,
+    30
+   ],
+   [
+    0,
+    120
+   ]
+  ]
+ },
+ "note": "Rule-based weighted similarity scoring evaluated on synthetic labeled data. Not trained machine learning.",
+ "performance_200x200": {
+  "pairs_compared": 40000,
+  "seconds": 4.36
+ }
+}

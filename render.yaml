@@ -1,0 +1,29 @@
+# FindBack Pakistan — Render Blueprint (free tier)
+# Deploy: Render Dashboard -> New -> Blueprint -> select this repo.
+# Database is Neon free PostgreSQL (external); set DATABASE_URL manually.
+services:
+  - type: web
+    name: findback-backend
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    plan: free
+    # Pick the region closest to your Neon database region.
+    region: frankfurt
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: DATABASE_URL
+        sync: false  # paste Neon connection string (keep ?sslmode=require)
+      - key: SECRET_KEY
+        generateValue: true  # Render generates a long random value
+      - key: ENCRYPTION_KEY
+        sync: false  # paste a Fernet key (see DEPLOY_REAL.md)
+      - key: CORS_ORIGINS
+        sync: false  # your Netlify URL, e.g. https://findback-pakistan.netlify.app
+      - key: PHOTO_STORAGE
+        value: db  # photos in PostgreSQL bytea (Render free disk is ephemeral)
+      - key: JWT_EXPIRE_MINUTES
+        value: "480"
